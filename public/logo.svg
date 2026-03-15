@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 32">
+  <rect width="32" height="32" rx="6" fill="#f59e0b"/>
+  <text x="16" y="23" font-size="18" font-family="monospace" font-weight="bold" fill="white" text-anchor="middle">🦙</text>
+  <text x="76" y="22" font-size="14" font-family="monospace" font-weight="bold" fill="#f59e0b" text-anchor="middle">llama.cpp</text>
+</svg>

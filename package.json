@@ -1,0 +1,26 @@
+{
+  "name": "llamacpp-book",
+  "version": "1.0.0",
+  "description": "llama.cpp 源码解析 —— 纯 C/C++ 实现的本地 LLM 推理引擎深度剖析",
+  "main": "index.js",
+  "scripts": {
+    "docs:dev": "vitepress dev",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coolclaws/llamacpp-book.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/coolclaws/llamacpp-book/issues"
+  },
+  "homepage": "https://github.com/coolclaws/llamacpp-book#readme",
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  },
+  "type": "module"
+}
